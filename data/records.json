@@ -1,0 +1,112 @@
+{
+  "animals": [
+    {
+      "id": "band-41",
+      "releaseAt": "2027-02-01T07:00:00Z",
+      "phase": "early"
+    },
+    {
+      "id": "band-62",
+      "releaseAt": "2027-02-03T08:00:00Z",
+      "phase": "early"
+    }
+  ],
+  "trackers": [
+    {
+      "id": "sat-10"
+    },
+    {
+      "id": "sat-27"
+    }
+  ],
+  "bindings": [
+    {
+      "id": "b-41",
+      "tracker": "sat-10",
+      "animal": "band-41",
+      "from": "2027-02-01T07:00:00Z",
+      "until": "2027-02-03T05:00:00Z"
+    },
+    {
+      "id": "b-62",
+      "tracker": "sat-10",
+      "animal": "band-62",
+      "from": "2027-02-03T08:00:00Z"
+    }
+  ],
+  "zones": [
+    {
+      "id": "reed",
+      "serves": [
+        "R1",
+        "RG"
+      ],
+      "support": [
+        "mud"
+      ]
+    },
+    {
+      "id": "mud",
+      "serves": [
+        "M1",
+        "RG"
+      ],
+      "support": [
+        "reed"
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "id": "x4-r1",
+      "sample": "s4",
+      "rev": 1,
+      "tracker": "sat-10",
+      "at": "2027-02-02T10:00:00Z",
+      "zoneCode": "M1"
+    },
+    {
+      "id": "x4-r2",
+      "sample": "s4",
+      "rev": 2,
+      "tracker": "sat-10",
+      "at": "2027-02-03T06:00:00Z",
+      "zoneCode": "M1"
+    },
+    {
+      "id": "x5-r1",
+      "sample": "s5",
+      "rev": 1,
+      "tracker": "sat-10",
+      "at": "2027-02-03T09:00:00Z",
+      "zoneCode": "RG"
+    }
+  ],
+  "sightings": [
+    {
+      "id": "w-41",
+      "animal": "band-41",
+      "zoneCode": "R1",
+      "kind": "ring",
+      "at": "2027-02-02T10:08:00Z"
+    },
+    {
+      "id": "w-62",
+      "zoneCode": "RG",
+      "kind": "species",
+      "at": "2027-02-03T09:10:00Z"
+    }
+  ],
+  "policies": [
+    {
+      "id": "early",
+      "checkDeviceAfterHours": 4,
+      "observeAfterHours": 8
+    },
+    {
+      "id": "settled",
+      "checkDeviceAfterHours": 12,
+      "observeAfterHours": 24
+    }
+  ]
+}
