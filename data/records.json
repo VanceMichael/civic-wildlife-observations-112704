@@ -108,5 +108,25 @@
       "checkDeviceAfterHours": 12,
       "observeAfterHours": 24
     }
+  ],
+  "handoverNotes": [
+    {
+      "id": "handover-41",
+      "animal": "band-41",
+      "from": "reed",
+      "to": "mud",
+      "signal": "x4-r1",
+      "issuedAt": "2027-02-02T10:04:00Z"
+    }
+  ],
+  "patrolNotes": [
+    {
+      "id": "patrol-01",
+      "animal": "band-41",
+      "zone": "mud",
+      "origin": "handover-41",
+      "kind": "assist",
+      "acceptedAt": "2027-02-02T10:06:00Z"
+    }
   ]
 }

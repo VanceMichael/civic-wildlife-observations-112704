@@ -35,6 +35,21 @@ test("复用设备的更正采时以及交界观察资料", () => {
     "zones",
     "support",
     "zones"
+  ],
+  [
+    "handoverNotes",
+    "signal",
+    "signals"
+  ],
+  [
+    "patrolNotes",
+    "origin",
+    "handoverNotes"
+  ],
+  [
+    "patrolNotes",
+    "animal",
+    "animals"
   ]
 ]) {
     const ids = new Set(data[related].map((row) => row.id));
